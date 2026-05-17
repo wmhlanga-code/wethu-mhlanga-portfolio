@@ -71,7 +71,7 @@ export default function Hero() {
             transition={{ delay: 0.45, duration: 0.7 }}
             className="text-lg md:text-xl text-[#8b95a8] mb-4 font-light tracking-wide"
           >
-            Freelance Web Developer &amp; DS &amp; Econ Student
+            Data Science &amp; Economics Student
           </motion.p>
 
           <motion.div
