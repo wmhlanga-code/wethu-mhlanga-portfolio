@@ -53,20 +53,26 @@ export default function About() {
             className="space-y-5 text-[#8b95a8] leading-relaxed text-[15px]"
           >
             <p>
-              I&apos;m a UWC alum who attended UWCSEA Dover in Singapore, and
-              I&apos;m currently studying Data Science &amp; Economics at
-              Macalester College. I enjoy solving problems through collaborative
-              and analytical thinking, and I love building things on the web.
-            </p>
-            <p>
-              As a freelance web developer I&apos;ve shipped real-world projects
-              for clients — from catering businesses to healthcare clinics —
-              handling everything from design to deployment under custom domains.
-            </p>
-            <p>
-              Outside of code, I love playing board games, staying active, and
-              I&apos;m a proud member of the Macalester College rugby club team.
-            </p>
+  I&apos;m a UWC alum who attended UWCSEA Dover in Singapore, and I&apos;m
+  currently studying Data Science &amp; Economics at Macalester College. I
+  thrive at the intersection of analytical thinking and collaborative
+  problem-solving, using data to uncover insights and build impactful
+  solutions.
+</p>
+<p>
+  My academic foundation allows me to approach complex economic challenges with
+  a rigorous quantitative lens. Beyond theoretical modeling, I love bringing
+  data-driven insights to life on the web; I have leveraged my technical skills
+  to build and deploy real-world digital solutions for diverse clients — from
+  healthcare clinics to catering businesses — handling everything from data
+  architecture to final deployment under custom domains.
+</p>
+<p>
+  Outside of analytics and academics, I love playing board games, staying
+  active, and I&apos;m a proud member of the Macalester College rugby club
+  team.
+</p>
+
           </motion.div>
 
           <motion.div
