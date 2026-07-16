@@ -33,19 +33,6 @@ const experiences = [
     ],
     tech: ["HTML", "CSS", "JavaScript", "TypeScript"],
   },
-  {
-    role: "Freelance Web Developer",
-    company: "Mpathy Clinic",
-    period: "Dec 2024",
-    location: "Remote",
-    description: [
-      "Built a responsive healthcare website to showcase clinic services, pricing, and contact details.",
-      "Developed an admin dashboard for tracking and organizing appointment and patient interaction data.",
-      "Implemented appointment management and service coordination to streamline clinical operations.",
-      "Deployed the project on GitHub Pages for reliable public access.",
-    ],
-    tech: ["HTML", "CSS", "JavaScript"],
-  },
 ];
 
 export default function Experience() {
