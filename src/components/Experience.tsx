@@ -14,7 +14,7 @@ const experiences = [
       "Designed and developed a responsive business website using HTML, CSS, and JavaScript.",
       "Implemented a clean, modern UI to showcase catering services, menus, and brand identity.",
       "Optimised layout for mobile and desktop devices to ensure cross-platform compatibility.",
-      "Integrated contact and inquiry sections to support customer engagement and lead generation.",
+      "Structured contact and inquiry flows to capture and organize customer lead data for the business.",
       "Deployed and maintained the site under a custom domain (divineprojects.site).",
     ],
     tech: ["HTML", "CSS", "JavaScript"],
@@ -27,7 +27,7 @@ const experiences = [
     description: [
       "Created and deployed a responsive portfolio website to showcase professional design services.",
       "Developed clear, user-friendly navigation with sections for Home, Services, About, and Contact.",
-      "Structured service packages and pricing to communicate value and encourage inquiries.",
+      "Applied economic reasoning to structure service packages and pricing that communicated value and encouraged inquiries.",
       "Built and integrated a contact form connecting users directly to WhatsApp and email.",
       "Deployed on GitHub Pages under a custom project URL.",
     ],
@@ -40,7 +40,7 @@ const experiences = [
     location: "Remote",
     description: [
       "Built a responsive healthcare website to showcase clinic services, pricing, and contact details.",
-      "Developed an admin dashboard for tracking appointments and patient interactions.",
+      "Developed an admin dashboard for tracking and organizing appointment and patient interaction data.",
       "Implemented appointment management and service coordination to streamline clinical operations.",
       "Deployed the project on GitHub Pages for reliable public access.",
     ],

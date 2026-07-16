@@ -87,9 +87,10 @@ export default function Hero() {
             transition={{ delay: 0.6 }}
             className="text-[#8b95a8] text-sm md:text-base max-w-lg mb-8 leading-relaxed"
           >
-            Data Science &amp; Economics student at Macalester College. I build
-            clean, responsive websites and enjoy solving problems through
-            collaborative and analytical thinking.
+            Data Science &amp; Economics student at Macalester College. I use
+            statistical modeling and quantitative analysis to understand
+            economic and social data, and I bring that same analytical
+            thinking into the web applications and tools I build.
           </motion.p>
 
           <motion.div

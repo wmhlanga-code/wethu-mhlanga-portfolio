@@ -60,12 +60,13 @@ export default function About() {
   solutions.
 </p>
 <p>
-  My academic foundation allows me to approach complex economic challenges with
-  a rigorous quantitative lens. Beyond theoretical modeling, I love bringing
-  data-driven insights to life on the web; I have leveraged my technical skills
-  to build and deploy real-world digital solutions for diverse clients — from
-  healthcare clinics to catering businesses — handling everything from data
-  architecture to final deployment under custom domains.
+  My economics coursework gives me a rigorous quantitative lens for analyzing
+  markets, incentives, and behavior, while my data science training sharpens
+  how I clean, model, and communicate data. I like taking that thinking beyond
+  the classroom — I&apos;ve applied it to build and deploy real-world digital
+  products for clients — from healthcare clinics to catering businesses —
+  handling everything from data architecture to final deployment under custom
+  domains.
 </p>
 <p>
   Outside of analytics and academics, I love playing board games, staying

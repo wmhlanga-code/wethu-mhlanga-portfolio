@@ -6,20 +6,20 @@ import { useRef } from "react";
 
 const skillGroups = [
   {
-    category: "Languages",
-    skills: ["Python", "Java", "TypeScript", "JavaScript", "HTML/CSS", "MySQL", "R", "PHP", "Swift", "Flutter"],
+    category: "Data Science",
+    skills: ["Python", "R", "MySQL", "pandas", "NumPy", "scikit-learn", "Jupyter", "Data Analysis", "Statistical Modeling"],
   },
   {
-    category: "Frameworks",
-    skills: ["React", "Next.js", "Node.js", "Bootstrap"],
+    category: "Economics",
+    skills: ["Econometrics", "Stata", "Quantitative Analysis", "Data Visualization", "Excel", "Tableau"],
+  },
+  {
+    category: "Web Development",
+    skills: ["TypeScript", "JavaScript", "Java", "HTML/CSS", "PHP", "Swift", "Flutter", "React", "Next.js", "Node.js", "Bootstrap", "Responsive Design", "REST APIs", "Admin Dashboards"],
   },
   {
     category: "Developer Tools",
-    skills: ["Git", "GitHub", "Firebase", "MAMP & MAMP Pro", "GitHub Pages"],
-  },
-  {
-    category: "Concepts",
-    skills: ["Responsive Design", "REST APIs", "Data Analysis", "SHA Cryptography", "Admin Dashboards"],
+    skills: ["Git", "GitHub", "Firebase", "MAMP & MAMP Pro", "GitHub Pages", "SHA Cryptography"],
   },
 ];
 
