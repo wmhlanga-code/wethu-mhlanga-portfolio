@@ -3,7 +3,6 @@ title: "Welcome to my blog"
 description: "Why I'm starting this site and what I plan to write about."
 date: 2026-12-04
 author: Wethu Mhlanga
-image: featured.png
 categories:
   - News
 ---

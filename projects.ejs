@@ -1,0 +1,21 @@
+```{=html}
+<div class="project-list">
+<% for (const item of items) { const ext = /^https?:/.test(item.path); const tgt = ext ? ' target="_blank" rel="noopener"' : ''; %>
+<article class="project">
+<a class="project-shot" href="<%- item.path %>"<%- tgt %> tabindex="-1" aria-hidden="true">
+<% if (item.image) { %><img src="<%- item.image %>" alt="" loading="lazy"><% } else { %><span class="shot-fallback"><span>sha1("password")</span><span>5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8</span></span><% } %>
+</a>
+<div class="project-body">
+<% if (item.when) { %><p class="project-when"><%= item.when %></p><% } %>
+<h2 class="project-title"><a href="<%- item.path %>"<%- tgt %>><%= item.title %></a></h2>
+<p class="project-desc"><%= item.description %></p>
+<p class="project-tech"><%= item.tech %></p>
+<div class="project-links">
+<% (item.links || []).forEach((link, i) => { const lt = /^https?:/.test(link.href) ? ' target="_blank" rel="noopener"' : ''; %><a class="btn <%= i === 0 ? 'btn-primary' : 'btn-outline-secondary' %>" href="<%- link.href %>"<%- lt %>><%= link.text %></a>
+<% }) %>
+</div>
+</div>
+</article>
+<% } %>
+</div>
+```

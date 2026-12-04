@@ -1,0 +1,29 @@
+/*-- scss:defaults --*/
+$paper: #12181F;
+$ink: #E6EBF0;
+$muted: #9AA7B5;
+$line: #26313C;
+$accent: #5FBF9F;
+$ochre: #E2B45A;
+$surface: #18212A;
+$tag-bg: #1C2C28;
+
+$body-bg: $paper;
+$body-color: $ink;
+$primary: $accent;
+$secondary: $muted;
+$link-color: $accent;
+$border-color: $line;
+$text-muted: $muted;
+$navbar-bg: $paper;
+$navbar-fg: $ink;
+$navbar-hl: $accent;
+$footer-bg: $paper;
+$footer-fg: $muted;
+$font-family-sans-serif: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: "Bricolage Grotesque", "Public Sans", sans-serif;
+$headings-font-weight: 600;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+$btn-border-radius: 999px;
+$btn-padding-x: 1.1rem;

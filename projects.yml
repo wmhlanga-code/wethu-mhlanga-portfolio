@@ -1,0 +1,26 @@
+# One entry per project, shown in this order on the Projects page.
+# `path` is where clicking the image or title goes.
+
+- title: "How Does Industry Affect Corporate Financial Strategy?"
+  when: "ECON 294, fall 2026"
+  description: "An R analysis of how nine South African companies in telecoms, banking and food retail decide between investing, paying dividends and repaying debt. Uses regression, PCA and k-means clustering to test whether industry shapes those choices."
+  tech: "R, Quarto, ggplot2, dplyr"
+  image: images/projects/econ-294.png
+  path: projects/econ-294/report/index.html
+  links:
+    - text: "Read the report"
+      href: projects/econ-294/report/index.html
+    - text: "Code"
+      href: https://github.com/wmhlanga-code/ECON-294-Project
+
+- title: "Frogtown Skills Hub"
+  when: "Summer research, 2026"
+  description: "A skill-sharing directory for the Frogtown neighborhood in Saint Paul, built with the Frogtown Neighborhood Association. Neighbors list what they can help with, admins approve listings, and anyone can search by skill, language or area and message each other."
+  tech: "Next.js, TypeScript, Supabase (PostgreSQL), Tailwind CSS"
+  image: images/projects/frogtown.png
+  path: https://frogtownskillshub.vercel.app
+  links:
+    - text: "Visit site"
+      href: https://frogtownskillshub.vercel.app
+    - text: "Code"
+      href: https://github.com/wmhlanga-code/frogtownskillshub

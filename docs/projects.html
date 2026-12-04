@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-badf56bd8311e5e7343e780c7c79d40a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-6efdf007fd70ea91daff201243500527.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-badf56bd8311e5e7343e780c7c79d40a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-1677f0a7e8209018a3e48771f61e628d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-cd1e77f9d3964b2d4e19614d5688114d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-1677f0a7e8209018a3e48771f61e628d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -90,9 +90,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-categories','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-when','listing-description','listing-tech','listing-image','listing-links',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-title","listing-when","listing-description","listing-tech","listing-image","listing-links"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -136,7 +136,7 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -309,7 +309,7 @@ window.Quarto = {
   </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+  <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
@@ -362,243 +362,75 @@ window.Quarto = {
     </nav>
 </header>
 <!-- content -->
-<header id="title-block-header" class="quarto-title-block default page-columns page-full">
-  <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-page-left">
-      <h1 class="title">Projects</h1>
-                      </div>
-  </div>
-    
-  
-  <div class="quarto-title-meta column-page-left">
-
-      
-    
-      
-    </div>
-    
-  
-  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(8)</span></div><div class="category" data-category="QUk=">AI <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q2xpZW50JTIwV29yaw==">Client Work <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RGF0YWJhc2Vz">Databases <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RWNvbm9taWNz">Economics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TW9iaWxlJTIwQXBw">Mobile App <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHl0aG9u">Python <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UmVzZWFyY2g=">Research <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U2VjdXJpdHk=">Security <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U3RhdGlzdGljYWwlMjBNb2RlbGluZw==">Statistical Modeling <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VHlwZVNjcmlwdA==">TypeScript <span class="quarto-category-count">(1)</span></div><div class="category" data-category="V2ViJTIwRGV2ZWxvcG1lbnQ=">Web Development <span class="quarto-category-count">(5)</span></div></div></div>
+    
 <!-- main -->
-<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content" tabindex="-1">
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Projects</h1>
+<p class="subtitle lead">Data analysis and research I have worked on.</p>
+</div>
 
 
 
+<div class="quarto-title-meta">
 
-
-
-
-
-
-
-<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
-<div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-listing-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Order By</option>
-      <option value="index" data-direction="asc">Default</option>
-      <option value="listing-title" data-direction="asc">
-        Title
-      </option>
-    </select>
+    
+  
+    
   </div>
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
-    </div>
-</div>
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="UiUyQ0Vjb25vbWljcyUyQ1N0YXRpc3RpY2FsJTIwTW9kZWxpbmc=" data-listing-file-modified-sort="1796417377506" data-listing-reading-time-sort="1" data-listing-word-count-sort="178">
-<a href="./projects/econ-294/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./projects/econ-294/featured.png" class="thumbnail-image card-img" style="height: 150px;" alt="Where each company&amp;#039;s money goes, by industry">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-How Does Industry Affect Corporate Financial Strategy?
-</h5>
-<div class="listing-categories">
+  
 
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('RWNvbm9taWNz'); return false;">Economics</div>
+</header>
 
-<div class="listing-category" onclick="window.quartoListingCategory('U3RhdGlzdGljYWwlMjBNb2RlbGluZw=='); return false;">Statistical Modeling</div>
 
-</div>
-<div class="card-text listing-description">
-<p>An R analysis for ECON 294 of how nine JSE-listed South African companies in telecoms, banking, and food retail spend and fund their capital.</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="UmVzZWFyY2glMkNXZWIlMjBEZXZlbG9wbWVudCUyQ0RhdGFiYXNlcw==" data-listing-file-modified-sort="1796417377509" data-listing-reading-time-sort="1" data-listing-word-count-sort="184">
-<a href="./projects/frogtown-skills-hub/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./projects/frogtown-skills-hub/featured.png" class="thumbnail-image card-img" style="height: 150px;" alt="Frogtown Skills Hub homepage">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Frogtown Skills Hub
-</h5>
-<div class="listing-categories">
 
-<div class="listing-category" onclick="window.quartoListingCategory('UmVzZWFyY2g='); return false;">Research</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('V2ViJTIwRGV2ZWxvcG1lbnQ='); return false;">Web Development</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('RGF0YWJhc2Vz'); return false;">Databases</div>
+
+<div class="quarto-listing quarto-listing-container-custom" id="listing-listing">
+<div class="project-list">
+
+<article class="project">
+<a class="project-shot" href="projects/econ-294/report/index.html" tabindex="-1" aria-hidden="true">
+<img src="images/projects/econ-294.png" alt="" loading="lazy">
+</a>
+<div class="project-body">
+<p class="project-when">ECON 294, fall 2026</p>
+<h2 class="project-title anchored"><a href="projects/econ-294/report/index.html">How Does Industry Affect Corporate Financial Strategy?</a></h2>
+<p class="project-desc">An R analysis of how nine South African companies in telecoms, banking and food retail decide between investing, paying dividends and repaying debt. Uses regression, PCA and k-means clustering to test whether industry shapes those choices.</p>
+<p class="project-tech">R, Quarto, ggplot2, dplyr</p>
+<div class="project-links">
+<a class="btn btn-primary" href="projects/econ-294/report/index.html">Read the report</a>
+<a class="btn btn-outline-secondary" href="https://github.com/wmhlanga-code/ECON-294-Project" target="&quot;_blank&quot;" rel="&quot;noopener&quot;">Code</a>
 
 </div>
-<div class="card-text listing-description">
-<p>A skill-sharing directory for the Frogtown neighborhood in Saint Paul, built as a summer research project with the Frogtown Neighborhood Association.</p>
 </div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="TW9iaWxlJTIwQXBwJTJDVHlwZVNjcmlwdCUyQ0FJ" data-listing-file-modified-sort="1796417377512" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
-<a href="./projects/skillup/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./projects/skillup/featured.png" class="thumbnail-image card-img" style="height: 150px;" alt="SkillUp — Local Services Marketplace">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-SkillUp — Local Services Marketplace
-</h5>
-<div class="listing-categories">
+</article>
 
-<div class="listing-category" onclick="window.quartoListingCategory('TW9iaWxlJTIwQXBw'); return false;">Mobile App</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VHlwZVNjcmlwdA=='); return false;">TypeScript</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QUk='); return false;">AI</div>
+<article class="project">
+<a class="project-shot" href="https://frogtownskillshub.vercel.app" target="&quot;_blank&quot;" rel="&quot;noopener&quot;" tabindex="-1" aria-hidden="true">
+<img src="images/projects/frogtown.png" alt="" loading="lazy">
+</a>
+<div class="project-body">
+<p class="project-when">Summer research, 2026</p>
+<h2 class="project-title anchored"><a href="https://frogtownskillshub.vercel.app" target="&quot;_blank&quot;" rel="&quot;noopener&quot;">Frogtown Skills Hub</a></h2>
+<p class="project-desc">A skill-sharing directory for the Frogtown neighborhood in Saint Paul, built with the Frogtown Neighborhood Association. Neighbors list what they can help with, admins approve listings, and anyone can search by skill, language or area and message each other.</p>
+<p class="project-tech">Next.js, TypeScript, Supabase (PostgreSQL), Tailwind CSS</p>
+<div class="project-links">
+<a class="btn btn-primary" href="https://frogtownskillshub.vercel.app" target="&quot;_blank&quot;" rel="&quot;noopener&quot;">Visit site</a>
+<a class="btn btn-outline-secondary" href="https://github.com/wmhlanga-code/frogtownskillshub" target="&quot;_blank&quot;" rel="&quot;noopener&quot;">Code</a>
 
 </div>
-<div class="card-text listing-description">
-<p>A location-based mobile marketplace connecting people with skilled professionals across South Africa.</p>
 </div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="3" data-categories="V2ViJTIwRGV2ZWxvcG1lbnQ=" data-listing-file-modified-sort="1796417377515" data-listing-reading-time-sort="1" data-listing-word-count-sort="36">
-<a href="./projects/usizo/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./projects/usizo/featured.png" class="thumbnail-image card-img" style="height: 150px;" alt="USIZO — Career Services Platform">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-USIZO — Career Services Platform
-</h5>
-<div class="listing-categories">
+</article>
 
-<div class="listing-category" onclick="window.quartoListingCategory('V2ViJTIwRGV2ZWxvcG1lbnQ='); return false;">Web Development</div>
-
-</div>
-<div class="card-text listing-description">
-<p>A career services platform for CV consultation, cover letters, and interview prep.</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="4" data-categories="V2ViJTIwRGV2ZWxvcG1lbnQlMkNDbGllbnQlMjBXb3Jr" data-listing-file-modified-sort="1796417377518" data-listing-reading-time-sort="1" data-listing-word-count-sort="46">
-<a href="./projects/design-craft/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./projects/design-craft/featured.png" class="thumbnail-image card-img" style="height: 150px;" alt="Design Craft Website">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Design Craft Website
-</h5>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('V2ViJTIwRGV2ZWxvcG1lbnQ='); return false;">Web Development</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q2xpZW50JTIwV29yaw=='); return false;">Client Work</div>
-
-</div>
-<div class="card-text listing-description">
-<p>A portfolio site for a design services business, with pricing packages and contact flows (client work).</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="5" data-categories="V2ViJTIwRGV2ZWxvcG1lbnQlMkNDbGllbnQlMjBXb3Jr" data-listing-file-modified-sort="1796417377520" data-listing-reading-time-sort="1" data-listing-word-count-sort="36">
-<a href="./projects/divine-projects/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./projects/divine-projects/featured.png" class="thumbnail-image card-img" style="height: 150px;" alt="Divine Projects Website">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Divine Projects Website
-</h5>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('V2ViJTIwRGV2ZWxvcG1lbnQ='); return false;">Web Development</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q2xpZW50JTIwV29yaw=='); return false;">Client Work</div>
-
-</div>
-<div class="card-text listing-description">
-<p>A responsive business website for a catering company (client work).</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="6" data-categories="V2ViJTIwRGV2ZWxvcG1lbnQ=" data-listing-file-modified-sort="1796417377522" data-listing-reading-time-sort="1" data-listing-word-count-sort="41">
-<a href="./projects/super-moms/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./projects/super-moms/featured.png" class="thumbnail-image card-img" style="height: 150px;" alt="Super Moms">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Super Moms
-</h5>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('V2ViJTIwRGV2ZWxvcG1lbnQ='); return false;">Web Development</div>
-
-</div>
-<div class="card-text listing-description">
-<p>A community website offering mothers resources, support, and connection.</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="7" data-categories="UHl0aG9uJTJDU2VjdXJpdHk=" data-listing-file-modified-sort="1796417377525" data-listing-reading-time-sort="1" data-listing-word-count-sort="34">
-<a href="./projects/sha1-cracker/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./projects/sha1-cracker/featured.png" class="thumbnail-image card-img" style="height: 150px;" alt="SHA-1 Password Cracking Game">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-SHA-1 Password Cracking Game
-</h5>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('UHl0aG9u'); return false;">Python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U2VjdXJpdHk='); return false;">Security</div>
-
-</div>
-<div class="card-text listing-description">
-<p>A Python dictionary-attack tool for cracking SHA-1 password hashes.</p>
-</div>
-</div>
-</div></a>
-</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div></main> <!-- /main -->

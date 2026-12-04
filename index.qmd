@@ -1,39 +1,51 @@
 ---
-title: "Wethu Mhlanga"
-subtitle: "Data Science & Economics Student"
-about:
-  id: intro-heading
-  template: trestles
-  image: images/profilepic.jpeg
-  links:
-    - icon: file-earmark-person
-      text: Resume
-      href: files/Wethu-Mhlanga-Resume.pdf
-    - icon: github
-      text: GitHub
-      href: https://github.com/wmhlanga-code
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com/in/wethu-mhlanga-b47953275
-    - icon: envelope
-      text: Email
-      href: mailto:wmhlanga@macalester.edu
+pagetitle: "Wethu Mhlanga"
+title-block-style: none
+page-layout: article
 ---
 
-:::{#intro-heading}
+::: {.hero}
 
-I'm a Data Science & Economics student at Macalester College. I use statistical modeling and quantitative analysis to understand economic and social data, and I bring that same analytical thinking into the tools I build.
+::: {.hero-text}
+<div class="hero-name" role="heading" aria-level="1">Wethu<br>Mhlanga</div>
 
-## Education
+[I study Data Science and Economics at Macalester College. I use statistical modeling to understand how markets, companies and communities work, and I build the tools to put that analysis in front of people.]{.hero-lede}
 
-Macalester College | St. Paul, MN <br>
-B.A. in Data Science & Economics | Sep 2025 – May 2029 | GPA 3.81
+::: {.hero-links}
+[Resume](files/Wethu-Mhlanga-Resume.pdf){.btn .btn-primary}
+[GitHub](https://github.com/wmhlanga-code){.btn .btn-outline-secondary}
+[LinkedIn](https://linkedin.com/in/wethu-mhlanga-b47953275){.btn .btn-outline-secondary}
+[Email](mailto:wmhlanga@macalester.edu){.btn .btn-outline-secondary}
+:::
+:::
 
-UWC South East Asia (Dover Campus) | Singapore
-
-## Recent work
-
-[Frogtown Skills Hub](projects/frogtown-skills-hub/index.qmd) — summer research building a neighborhood skill-sharing directory <br>
-[How Does Industry Affect Corporate Financial Strategy?](projects/econ-294/index.qmd) — an R analysis of nine South African companies
+::: {.hero-photo}
+![](images/profilepic.jpeg){fig-alt="Wethu Mhlanga"}
+:::
 
 :::
+
+## Recent work {.section-heading}
+
+::: {.recent}
+
+::: {.recent-item}
+### [How Does Industry Affect Corporate Financial Strategy?](projects/econ-294/report/index.html)
+An R analysis of how nine South African companies in telecoms, banking and food retail invest, pay shareholders and manage debt. ECON 294, fall 2026.
+:::
+
+::: {.recent-item}
+### [Frogtown Skills Hub](https://frogtownskillshub.vercel.app)
+A neighborhood skill-sharing directory for Saint Paul's Frogtown, built as summer research with the Frogtown Neighborhood Association.
+:::
+
+:::
+
+[See all projects](projects.qmd){.more-link}
+
+## Education {.section-heading}
+
+**Macalester College**, St. Paul, MN<br>
+B.A. Data Science and Economics, 2025–2029. GPA 3.81.
+
+**UWC South East Asia (Dover Campus)**, Singapore

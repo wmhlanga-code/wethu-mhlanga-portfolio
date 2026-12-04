@@ -4,63 +4,28 @@
     "href": "posts.html",
     "title": "Posts",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nWelcome to my blog\n\n\n\nNews\n\n\n\n\nWhy I’m starting this site and what I plan to write about.\n\n\n\n\n\n\nDec 4, 2026\n\n\nWethu Mhlanga\n\n\n\n\n\nNo matching items"
+    "text": "Welcome to my blog\n\n\n\nNews\n\n\n\n\nWhy I’m starting this site and what I plan to write about.\n\n\n\n\n\n\nDec 4, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Wethu Mhlanga",
     "section": "",
-    "text": "Resume\n  \n  \n    \n     GitHub\n  \n  \n    \n     LinkedIn\n  \n  \n    \n     Email\n  \n\n  \n  \nI’m a Data Science & Economics student at Macalester College. I use statistical modeling and quantitative analysis to understand economic and social data, and I bring that same analytical thinking into the tools I build.\n\n\nMacalester College | St. Paul, MN  B.A. in Data Science & Economics | Sep 2025 – May 2029 | GPA 3.81\nUWC South East Asia (Dover Campus) | Singapore\n\n\n\nFrogtown Skills Hub — summer research building a neighborhood skill-sharing directory  How Does Industry Affect Corporate Financial Strategy? — an R analysis of nine South African companies"
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Wethu Mhlanga",
-    "section": "",
-    "text": "Macalester College | St. Paul, MN  B.A. in Data Science & Economics | Sep 2025 – May 2029 | GPA 3.81\nUWC South East Asia (Dover Campus) | Singapore"
+    "text": "WethuMhlanga\n\nI study Data Science and Economics at Macalester College. I use statistical modeling to understand how markets, companies and communities work, and I build the tools to put that analysis in front of people.\n\nResume GitHub LinkedIn Email"
   },
   {
     "objectID": "index.html#recent-work",
     "href": "index.html#recent-work",
     "title": "Wethu Mhlanga",
-    "section": "",
-    "text": "Frogtown Skills Hub — summer research building a neighborhood skill-sharing directory  How Does Industry Affect Corporate Financial Strategy? — an R analysis of nine South African companies"
+    "section": "Recent work",
+    "text": "Recent work\n\n\nHow Does Industry Affect Corporate Financial Strategy?\nAn R analysis of how nine South African companies in telecoms, banking and food retail invest, pay shareholders and manage debt. ECON 294, fall 2026.\n\n\nFrogtown Skills Hub\nA neighborhood skill-sharing directory for Saint Paul’s Frogtown, built as summer research with the Frogtown Neighborhood Association.\n\n\nSee all projects"
   },
   {
-    "objectID": "projects/sha1-cracker/index.html",
-    "href": "projects/sha1-cracker/index.html",
-    "title": "SHA-1 Password Cracking Game",
-    "section": "",
-    "text": "A Python-based SHA-1 hash cracking tool using a dictionary attack. It uses Python’s hashlib to generate and compare digests, processes large password lists from external files, and handles edge cases robustly.\nBuilt with: Python, hashlib"
-  },
-  {
-    "objectID": "projects/econ-294/index.html",
-    "href": "projects/econ-294/index.html",
-    "title": "How Does Industry Affect Corporate Financial Strategy?",
-    "section": "",
-    "text": "ECON 294 · Macalester College · Fall 2026\nDo companies in the same industry make similar financial decisions? I looked at nine companies listed on the Johannesburg Stock Exchange over five financial years (about 2021–2026), giving 45 company-years of data."
-  },
-  {
-    "objectID": "projects/econ-294/index.html#what-the-analysis-does",
-    "href": "projects/econ-294/index.html#what-the-analysis-does",
-    "title": "How Does Industry Affect Corporate Financial Strategy?",
-    "section": "What the analysis does",
-    "text": "What the analysis does\n\nWhere the money goes: splits each company’s spending into investment, dividends, buybacks, and debt repayment.\nIndustry vs. dividends: compares investment with dividend payouts, and uses R² to measure how much of each is explained by industry.\nClustering: uses PCA and k-means to test whether companies group by industry from their numbers alone.\nCapital structure: tests Modigliani–Miller, trade-off theory, and pecking-order theory using leverage and cash shortfalls.\n\n\n\n\nCompanies clustered with PCA and k-means using only their financial ratios.\n\n\nBuilt with: R, Quarto, dplyr, tidyr, ggplot2. Every figure in the dataset is checked against the source filings by a verification script.\nRead the full report View the code on GitHub"
-  },
-  {
-    "objectID": "projects/usizo/index.html",
-    "href": "projects/usizo/index.html",
-    "title": "USIZO — Career Services Platform",
-    "section": "",
-    "text": "A career services platform offering CV consultation, cover letter writing, and interview preparation. Features ATS-optimised CV review, role-specific cover letters, and one-on-one interview coaching.\nBuilt with: Next.js, JavaScript, Tailwind CSS\nView the code on GitHub · Live site"
-  },
-  {
-    "objectID": "projects/design-craft/index.html",
-    "href": "projects/design-craft/index.html",
-    "title": "Design Craft Website",
-    "section": "",
-    "text": "A responsive portfolio site for a design services business (poster design, CV writing, web development). Includes service packages and pricing structured using economic reasoning, plus a contact form connecting users to WhatsApp and email.\nBuilt with: HTML, CSS, JavaScript, TypeScript\nView the code on GitHub · Live site"
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Wethu Mhlanga",
+    "section": "Education",
+    "text": "Education\nMacalester College, St. Paul, MN B.A. Data Science and Economics, 2025–2029. GPA 3.81.\nUWC South East Asia (Dover Campus), Singapore"
   },
   {
     "objectID": "posts/welcome/index.html",
@@ -70,74 +35,39 @@
     "text": "Welcome! This is where I’ll share learning guides and write-ups on data science, statistics, and economics — things I’ve picked up in class and in my own projects.\nStay tuned."
   },
   {
-    "objectID": "projects/frogtown-skills-hub/index.html",
-    "href": "projects/frogtown-skills-hub/index.html",
-    "title": "Frogtown Skills Hub",
-    "section": "",
-    "text": "Research Assistant, Macalester College × Frogtown Neighborhood Association · Summer 2026\nNeighbors in Frogtown have skills, tools, and knowledge worth sharing, but there wasn’t a good way to find each other. Frogtown Skills Hub is a neighborhood directory: you offer what you can help with, a community admin reviews it, and then anyone in the neighborhood can search the directory and reach out."
-  },
-  {
-    "objectID": "projects/frogtown-skills-hub/index.html#what-i-did",
-    "href": "projects/frogtown-skills-hub/index.html#what-i-did",
-    "title": "Frogtown Skills Hub",
-    "section": "What I did",
-    "text": "What I did\n\nResearch: benchmarked 10+ community platforms from around the world to compare their data structures and how they keep people engaged.\nData design: built a PostgreSQL/Supabase schema with 8 normalized tables, custom indexes, and Row-Level Security so private contact details never leak to visitors.\nSearch: made a mobile-first directory with real-time search across names, skills, and languages, filtered by the neighborhood’s 13 quadrants. People share a general area, not an exact address.\nMessaging and moderation: added real-time messaging, a report button on every conversation, and an admin panel for approving listings and posting neighborhood updates.\n\n\n\n\nFrogtown is split into 13 quadrants, so neighbors can find help nearby without sharing their address.\n\n\nBuilt with: Next.js 14, TypeScript, Tailwind CSS, Supabase (PostgreSQL)\nView the code on GitHub"
-  },
-  {
-    "objectID": "projects/skillup/index.html",
-    "href": "projects/skillup/index.html",
-    "title": "SkillUp — Local Services Marketplace",
-    "section": "",
-    "text": "A location-based mobile marketplace connecting service seekers with skilled professionals across South Africa. Users browse nearby providers on a live map, filter by category and rating, book instantly, and chat in-app. Providers toggle availability, manage bookings, and get AI-powered pricing guidance.\nBuilt with: React Native, Expo, TypeScript, Supabase, NativeWind, Groq AI\nStatus: in progress\nView the code on GitHub · Live demo"
-  },
-  {
-    "objectID": "projects/super-moms/index.html",
-    "href": "projects/super-moms/index.html",
-    "title": "Super Moms",
-    "section": "",
-    "text": "A community website for mothers providing resources, support, and connections throughout the motherhood journey. Features a hero slideshow, mission and values sections, mother stories, founder profiles, and a donation flow.\nBuilt with: HTML, CSS, JavaScript\nView the code on GitHub · Live site"
-  },
-  {
-    "objectID": "projects/divine-projects/index.html",
-    "href": "projects/divine-projects/index.html",
-    "title": "Divine Projects Website",
-    "section": "",
-    "text": "A responsive business website for a catering company. A modern UI showcases services, menus, and brand identity, optimised for mobile and desktop, with contact and inquiry flows that capture customer leads.\nBuilt with: HTML, CSS, JavaScript\nLive site"
-  },
-  {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nHow Does Industry Affect Corporate Financial Strategy?\n\n\n\nR\n\nEconomics\n\nStatistical Modeling\n\n\n\nAn R analysis for ECON 294 of how nine JSE-listed South African companies in telecoms, banking, and food retail spend and fund their capital.\n\n\n\n\n\n\n\n\n\n\n\n\nFrogtown Skills Hub\n\n\n\nResearch\n\nWeb Development\n\nDatabases\n\n\n\nA skill-sharing directory for the Frogtown neighborhood in Saint Paul, built as a summer research project with the Frogtown Neighborhood Association.\n\n\n\n\n\n\n\n\n\n\n\n\nSkillUp — Local Services Marketplace\n\n\n\nMobile App\n\nTypeScript\n\nAI\n\n\n\nA location-based mobile marketplace connecting people with skilled professionals across South Africa.\n\n\n\n\n\n\n\n\n\n\n\n\nUSIZO — Career Services Platform\n\n\n\nWeb Development\n\n\n\nA career services platform for CV consultation, cover letters, and interview prep.\n\n\n\n\n\n\n\n\n\n\n\n\nDesign Craft Website\n\n\n\nWeb Development\n\nClient Work\n\n\n\nA portfolio site for a design services business, with pricing packages and contact flows (client work).\n\n\n\n\n\n\n\n\n\n\n\n\nDivine Projects Website\n\n\n\nWeb Development\n\nClient Work\n\n\n\nA responsive business website for a catering company (client work).\n\n\n\n\n\n\n\n\n\n\n\n\nSuper Moms\n\n\n\nWeb Development\n\n\n\nA community website offering mothers resources, support, and connection.\n\n\n\n\n\n\n\n\n\n\n\n\nSHA-1 Password Cracking Game\n\n\n\nPython\n\nSecurity\n\n\n\nA Python dictionary-attack tool for cracking SHA-1 password hashes.\n\n\n\n\n\nNo matching items"
+    "text": "ECON 294, fall 2026\nHow Does Industry Affect Corporate Financial Strategy?\nAn R analysis of how nine South African companies in telecoms, banking and food retail decide between investing, paying dividends and repaying debt. Uses regression, PCA and k-means clustering to test whether industry shapes those choices.\nR, Quarto, ggplot2, dplyr\n\nRead the report\nCode\n\n\n\n\n\n\n\n\n\n\nSummer research, 2026\nFrogtown Skills Hub\nA skill-sharing directory for the Frogtown neighborhood in Saint Paul, built with the Frogtown Neighborhood Association. Neighbors list what they can help with, admins approve listings, and anyone can search by skill, language or area and message each other.\nNext.js, TypeScript, Supabase (PostgreSQL), Tailwind CSS\n\nVisit site\nCode\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About Me",
     "section": "",
-    "text": "I’m a UWC alum who attended UWCSEA Dover in Singapore, and I’m currently studying Data Science & Economics at Macalester College. I thrive at the intersection of analytical thinking and collaborative problem-solving, using data to uncover insights and build impactful solutions.\nMy economics coursework gives me a rigorous quantitative lens for analyzing markets, incentives, and behavior, while my data science training sharpens how I clean, model, and communicate data. I like taking that thinking beyond the classroom, from research with the Frogtown Neighborhood Association to building and deploying websites for clients.\nOutside of analytics and academics, I love playing board games, staying active, and I’m a proud member of the Macalester College rugby club team.\nDownload my resume (PDF)"
+    "text": "I’m a UWC alum who attended UWCSEA Dover in Singapore, and I’m currently studying Data Science & Economics at Macalester College. I thrive at the intersection of analytical thinking and collaborative problem-solving, using data to uncover insights and build impactful solutions.\nMy economics coursework gives me a rigorous quantitative lens for analyzing markets, incentives, and behavior, while my data science training sharpens how I clean, model, and communicate data. I like taking that thinking beyond the classroom, from research with the Frogtown Neighborhood Association to my economics coursework projects.\nOutside of analytics and academics, I love playing board games, staying active, and I’m a proud member of the Macalester College rugby club team.\nDownload my resume (PDF)"
   },
   {
     "objectID": "about.html#education",
     "href": "about.html#education",
     "title": "About Me",
     "section": "Education",
-    "text": "Education\nMacalester College · B.A. Data Science & Economics · Sep 2025 – May 2029 · GPA 3.81/4.0\n\nRelevant coursework: Linear Algebra, Machine Learning, Statistical Modeling, Data Visualization, Object-Oriented Programming, Principles of Economics, Introduction to Corporate Finance\nHonors: Dean’s List; Kofi Annan Scholarship; Turck Presidential Honor Scholarship; Davis United World College Scholarship\n\nUWC South East Asia (Dover Campus) · Singapore"
+    "text": "Education\nMacalester College, B.A. Data Science and Economics Sep 2025 – May 2029, GPA 3.81/4.0\n\nRelevant coursework: Linear Algebra, Machine Learning, Statistical Modeling, Data Visualization, Object-Oriented Programming, Principles of Economics, Introduction to Corporate Finance\nHonors: Dean’s List; Kofi Annan Scholarship; Turck Presidential Honor Scholarship; Davis United World College Scholarship\n\nUWC South East Asia (Dover Campus), Singapore"
   },
   {
     "objectID": "about.html#experience",
     "href": "about.html#experience",
     "title": "About Me",
     "section": "Experience",
-    "text": "Experience\n\nMacFund Fundraising Specialist — Macalester College\nSep 2026 – Present\n\nDrive alumni and parent engagement through outreach calls, updates, and fundraising conversations.\nHelped plan major campus events, including the 2026 Reunion and academic prep.\nManage donor relationships through personalized correspondence and inquiry support.\n\n\n\nResearch Assistant — Macalester College × Frogtown Neighborhood Association\nJune 2026 – Aug 2026\n\nBenchmarked 10+ global community platforms to analyze their data structures and engagement models.\nBuilt a PostgreSQL/Supabase schema with 8 normalized tables, custom indexing, and Row-Level Security.\nDeveloped a mobile-first Next.js/TypeScript directory with real-time multi-filter search across 13 zones. See the project →\n\n\n\nFreelance Web Developer — Divine Projects & Design Craft\nMay – June 2025\n\nDesigned, built, and deployed responsive business websites for a catering company (divineprojects.site) and a design services business.\nStructured contact and inquiry flows to capture customer leads, and used economic reasoning to structure service packages and pricing."
+    "text": "Experience\n\nMacFund Fundraising Specialist\nMacalester College, Sep 2026 – present\n\nDrive alumni and parent engagement through outreach calls, updates, and fundraising conversations.\nHelped plan major campus events, including the 2026 Reunion and academic prep.\nManage donor relationships through personalized correspondence and inquiry support.\n\n\n\nResearch Assistant\nMacalester College with the Frogtown Neighborhood Association, June – Aug 2026\n\nBenchmarked 10+ global community platforms to analyze their data structures and engagement models.\nBuilt a PostgreSQL/Supabase schema with 8 normalized tables, custom indexing, and Row-Level Security.\nDeveloped a mobile-first Next.js/TypeScript directory with real-time multi-filter search across 13 zones. Visit the site"
   },
   {
     "objectID": "about.html#leadership",
     "href": "about.html#leadership",
     "title": "About Me",
     "section": "Leadership",
-    "text": "Leadership\n\nHead of Africa Global Concerns — UWCSEA (Dover Campus)\nSep 2023 – Nov 2024\n\nTanzania Scholarships: fully funded high school education for two students.\nBosele House Support: partnered with a Johannesburg home to provide shelter and care for vulnerable youth."
+    "text": "Leadership\n\nHead of Africa Global Concerns\nUWCSEA (Dover Campus), Sep 2023 – Nov 2024\n\nTanzania Scholarships: fully funded high school education for two students.\nBosele House Support: partnered with a Johannesburg home to provide shelter and care for vulnerable youth."
   },
   {
     "objectID": "about.html#certifications",
