@@ -16,7 +16,6 @@ website:
         text: Home
       - about.qmd
       - projects.qmd
-      - posts.qmd
       - href: files/Wethu-Mhlanga-Resume.pdf
         text: Resume
       - icon: github

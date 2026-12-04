@@ -1,11 +1,5 @@
 [
   {
-    "listing": "/posts.html",
-    "items": [
-      "/posts/welcome/index.html"
-    ]
-  },
-  {
     "listing": "/projects.html",
     "items": []
   }

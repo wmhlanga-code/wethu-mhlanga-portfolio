@@ -1,23 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://wmhlanga-code.github.io/wethu-mhlanga-portfolio/posts.html</loc>
-    <lastmod>2026-12-04T21:24:00.256Z</lastmod>
-  </url>
-  <url>
-    <loc>https://wmhlanga-code.github.io/wethu-mhlanga-portfolio/index.html</loc>
-    <lastmod>2026-12-04T21:24:59.322Z</lastmod>
-  </url>
-  <url>
-    <loc>https://wmhlanga-code.github.io/wethu-mhlanga-portfolio/posts/welcome/index.html</loc>
-    <lastmod>2026-12-04T21:23:08.992Z</lastmod>
+    <loc>https://wmhlanga-code.github.io/wethu-mhlanga-portfolio/about.html</loc>
+    <lastmod>2026-12-04T21:32:52.974Z</lastmod>
   </url>
   <url>
     <loc>https://wmhlanga-code.github.io/wethu-mhlanga-portfolio/projects.html</loc>
     <lastmod>2026-12-04T21:26:18.238Z</lastmod>
   </url>
   <url>
-    <loc>https://wmhlanga-code.github.io/wethu-mhlanga-portfolio/about.html</loc>
-    <lastmod>2026-12-04T21:32:52.974Z</lastmod>
+    <loc>https://wmhlanga-code.github.io/wethu-mhlanga-portfolio/index.html</loc>
+    <lastmod>2026-12-04T21:24:59.322Z</lastmod>
   </url>
 </urlset>

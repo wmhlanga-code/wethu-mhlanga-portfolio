@@ -1,47 +1,5 @@
 [
   {
-    "objectID": "posts.html",
-    "href": "posts.html",
-    "title": "Posts",
-    "section": "",
-    "text": "Welcome to my blog\n\n\n\nNews\n\n\n\n\nWhy I’m starting this site and what I plan to write about.\n\n\n\n\n\n\nDec 4, 2026\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Wethu Mhlanga",
-    "section": "",
-    "text": "WethuMhlanga\n\nI study Data Science and Economics at Macalester College. I use statistical modeling to understand how markets, companies and communities work, and I build the tools to put that analysis in front of people.\n\nResume GitHub LinkedIn Email"
-  },
-  {
-    "objectID": "index.html#recent-work",
-    "href": "index.html#recent-work",
-    "title": "Wethu Mhlanga",
-    "section": "Recent work",
-    "text": "Recent work\n\n\nHow Does Industry Affect Corporate Financial Strategy?\nAn R analysis of how nine South African companies in telecoms, banking and food retail invest, pay shareholders and manage debt. ECON 294, fall 2026.\n\n\nFrogtown Skills Hub\nA neighborhood skill-sharing directory for Saint Paul’s Frogtown, built as summer research with the Frogtown Neighborhood Association.\n\n\nSee all projects"
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Wethu Mhlanga",
-    "section": "Education",
-    "text": "Education\nMacalester College, St. Paul, MN B.A. Data Science and Economics, 2025–2029. GPA 3.81.\nUWC South East Asia (Dover Campus), Singapore"
-  },
-  {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome to my blog",
-    "section": "",
-    "text": "Welcome! This is where I’ll share learning guides and write-ups on data science, statistics, and economics — things I’ve picked up in class and in my own projects.\nStay tuned."
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "ECON 294, fall 2026\nHow Does Industry Affect Corporate Financial Strategy?\nAn R analysis of how nine South African companies in telecoms, banking and food retail decide between investing, paying dividends and repaying debt. Uses regression, PCA and k-means clustering to test whether industry shapes those choices.\nR, Quarto, ggplot2, dplyr\n\nRead the report\nCode\n\n\n\n\n\n\n\n\n\n\nSummer research, 2026\nFrogtown Skills Hub\nA skill-sharing directory for the Frogtown neighborhood in Saint Paul, built with the Frogtown Neighborhood Association. Neighbors list what they can help with, admins approve listings, and anyone can search by skill, language or area and message each other.\nNext.js, TypeScript, Supabase (PostgreSQL), Tailwind CSS\n\nVisit site\nCode\n\n\n\n\n\n\nNo matching items"
-  },
-  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About Me",
@@ -89,5 +47,33 @@
     "title": "About Me",
     "section": "Contact",
     "text": "Contact\n\nEmail: wmhlanga@macalester.edu\nGitHub: github.com/wmhlanga-code\nLinkedIn: linkedin.com/in/wethu-mhlanga-b47953275"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "ECON 294, fall 2026\nHow Does Industry Affect Corporate Financial Strategy?\nAn R analysis of how nine South African companies in telecoms, banking and food retail decide between investing, paying dividends and repaying debt. Uses regression, PCA and k-means clustering to test whether industry shapes those choices.\nR, Quarto, ggplot2, dplyr\n\nRead the report\nCode\n\n\n\n\n\n\n\n\n\n\nSummer research, 2026\nFrogtown Skills Hub\nA skill-sharing directory for the Frogtown neighborhood in Saint Paul, built with the Frogtown Neighborhood Association. Neighbors list what they can help with, admins approve listings, and anyone can search by skill, language or area and message each other.\nNext.js, TypeScript, Supabase (PostgreSQL), Tailwind CSS\n\nVisit site\nCode\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Wethu Mhlanga",
+    "section": "",
+    "text": "WethuMhlanga\n\nI study Data Science and Economics at Macalester College. I use statistical modeling to understand how markets, companies and communities work, and I build the tools to put that analysis in front of people.\n\nResume GitHub LinkedIn Email"
+  },
+  {
+    "objectID": "index.html#recent-work",
+    "href": "index.html#recent-work",
+    "title": "Wethu Mhlanga",
+    "section": "Recent work",
+    "text": "Recent work\n\n\nHow Does Industry Affect Corporate Financial Strategy?\nAn R analysis of how nine South African companies in telecoms, banking and food retail invest, pay shareholders and manage debt. ECON 294, fall 2026.\n\n\nFrogtown Skills Hub\nA neighborhood skill-sharing directory for Saint Paul’s Frogtown, built as summer research with the Frogtown Neighborhood Association.\n\n\nSee all projects"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Wethu Mhlanga",
+    "section": "Education",
+    "text": "Education\nMacalester College, St. Paul, MN B.A. Data Science and Economics, 2025–2029. GPA 3.81.\nUWC South East Asia (Dover Campus), Singapore"
   }
 ]

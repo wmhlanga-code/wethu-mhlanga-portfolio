@@ -2,10 +2,9 @@
 
 Personal STAT/DS portfolio built with [Quarto](https://quarto.org/) and hosted on GitHub Pages.
 
-- `index.qmd` — home page (trestles about template)
+- `index.qmd` — home page
 - `about.qmd` — background, experience, skills, contact
-- `projects/<name>/index.qmd` — one folder per project (with `featured.png`)
-- `posts/<name>/index.qmd` — one folder per blog post / learning guide
+- `projects.qmd` — projects page; add or edit projects in `projects.yml` (screenshots go in `images/projects/`)
 
 ## Build
 
