@@ -1,0 +1,18 @@
+---
+title: "Super Moms"
+description: "A community website offering mothers resources, support, and connection."
+order: 2
+image: featured.png
+image-alt: "Super Moms"
+categories:
+  - Web Development
+about:
+  template: solana
+  image: featured.png
+---
+
+A community website for mothers providing resources, support, and connections throughout the motherhood journey. Features a hero slideshow, mission and values sections, mother stories, founder profiles, and a donation flow.
+
+**Built with:** HTML, CSS, JavaScript
+
+[View the code on GitHub](https://github.com/WethuMhlanga/Super-Moms) · [Live site](https://wethumhlanga.github.io/Super-Moms/)

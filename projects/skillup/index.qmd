@@ -1,0 +1,22 @@
+---
+title: "SkillUp — Local Services Marketplace"
+description: "A location-based mobile marketplace connecting people with skilled professionals across South Africa."
+order: 6
+image: featured.png
+image-alt: "SkillUp — Local Services Marketplace"
+categories:
+  - Mobile App
+  - TypeScript
+  - AI
+about:
+  template: solana
+  image: featured.png
+---
+
+A location-based mobile marketplace connecting service seekers with skilled professionals across South Africa. Users browse nearby providers on a live map, filter by category and rating, book instantly, and chat in-app. Providers toggle availability, manage bookings, and get AI-powered pricing guidance.
+
+**Built with:** React Native, Expo, TypeScript, Supabase, NativeWind, Groq AI
+
+*Status: in progress*
+
+[View the code on GitHub](https://github.com/wmhlanga-code/Skill-Up-App) · [Live demo](https://wmhlanga-code.github.io/Skill-Up-App/)

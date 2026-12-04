@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - googled42d796b29753c4b.html
+    - files/
+    - projects/econ-294/report/
+
+website:
+  title: "Wethu Mhlanga"
+  site-url: https://wmhlanga-code.github.io/wethu-mhlanga-portfolio/
+  description: "Data Science & Economics student at Macalester College."
+  navbar:
+    right:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+      - projects.qmd
+      - posts.qmd
+      - href: files/Wethu-Mhlanga-Resume.pdf
+        text: Resume
+      - icon: github
+        href: https://github.com/wmhlanga-code
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://linkedin.com/in/wethu-mhlanga-b47953275
+        aria-label: LinkedIn
+  page-footer:
+    left: |
+      &copy; Wethu Mhlanga, 2026<br>
+      All content licensed under <i class='bi-badge-cc'></i>
+      [(CC BY-NC-SA 4.0)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
+    right: |
+      Site built with <a href='https://quarto.org/'>Quarto</a>
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [darkly, styles.scss]
+    toc: false

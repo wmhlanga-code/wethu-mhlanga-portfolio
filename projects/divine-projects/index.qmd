@@ -1,0 +1,19 @@
+---
+title: "Divine Projects Website"
+description: "A responsive business website for a catering company (client work)."
+order: 3
+image: featured.png
+image-alt: "Divine Projects Website"
+categories:
+  - Web Development
+  - Client Work
+about:
+  template: solana
+  image: featured.png
+---
+
+A responsive business website for a catering company. A modern UI showcases services, menus, and brand identity, optimised for mobile and desktop, with contact and inquiry flows that capture customer leads.
+
+**Built with:** HTML, CSS, JavaScript
+
+[Live site](https://divineprojects.site)

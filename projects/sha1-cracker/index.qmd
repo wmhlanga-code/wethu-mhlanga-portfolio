@@ -1,0 +1,17 @@
+---
+title: "SHA-1 Password Cracking Game"
+description: "A Python dictionary-attack tool for cracking SHA-1 password hashes."
+order: 1
+image: featured.png
+image-alt: "SHA-1 Password Cracking Game"
+categories:
+  - Python
+  - Security
+about:
+  template: solana
+  image: featured.png
+---
+
+A Python-based SHA-1 hash cracking tool using a dictionary attack. It uses Python's `hashlib` to generate and compare digests, processes large password lists from external files, and handles edge cases robustly.
+
+**Built with:** Python, hashlib

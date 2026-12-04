@@ -1,0 +1,21 @@
+[
+  {
+    "listing": "/posts.html",
+    "items": [
+      "/posts/welcome/index.html"
+    ]
+  },
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/econ-294/index.html",
+      "/projects/frogtown-skills-hub/index.html",
+      "/projects/skillup/index.html",
+      "/projects/usizo/index.html",
+      "/projects/design-craft/index.html",
+      "/projects/divine-projects/index.html",
+      "/projects/super-moms/index.html",
+      "/projects/sha1-cracker/index.html"
+    ]
+  }
+]

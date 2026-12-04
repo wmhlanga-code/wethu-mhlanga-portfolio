@@ -1,0 +1,39 @@
+---
+title: "Wethu Mhlanga"
+subtitle: "Data Science & Economics Student"
+about:
+  id: intro-heading
+  template: trestles
+  image: images/profilepic.jpeg
+  links:
+    - icon: file-earmark-person
+      text: Resume
+      href: files/Wethu-Mhlanga-Resume.pdf
+    - icon: github
+      text: GitHub
+      href: https://github.com/wmhlanga-code
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/wethu-mhlanga-b47953275
+    - icon: envelope
+      text: Email
+      href: mailto:wmhlanga@macalester.edu
+---
+
+:::{#intro-heading}
+
+I'm a Data Science & Economics student at Macalester College. I use statistical modeling and quantitative analysis to understand economic and social data, and I bring that same analytical thinking into the tools I build.
+
+## Education
+
+Macalester College | St. Paul, MN <br>
+B.A. in Data Science & Economics | Sep 2025 – May 2029 | GPA 3.81
+
+UWC South East Asia (Dover Campus) | Singapore
+
+## Recent work
+
+[Frogtown Skills Hub](projects/frogtown-skills-hub/index.qmd) — summer research building a neighborhood skill-sharing directory <br>
+[How Does Industry Affect Corporate Financial Strategy?](projects/econ-294/index.qmd) — an R analysis of nine South African companies
+
+:::

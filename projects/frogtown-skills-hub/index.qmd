@@ -1,0 +1,31 @@
+---
+title: "Frogtown Skills Hub"
+description: "A skill-sharing directory for the Frogtown neighborhood in Saint Paul, built as a summer research project with the Frogtown Neighborhood Association."
+order: 7
+image: featured.png
+image-alt: "Frogtown Skills Hub homepage"
+categories:
+  - Research
+  - Web Development
+  - Databases
+about:
+  template: solana
+  image: featured.png
+---
+
+**Research Assistant, Macalester College × Frogtown Neighborhood Association · Summer 2026**
+
+Neighbors in Frogtown have skills, tools, and knowledge worth sharing, but there wasn't a good way to find each other. Frogtown Skills Hub is a neighborhood directory: you offer what you can help with, a community admin reviews it, and then anyone in the neighborhood can search the directory and reach out.
+
+## What I did
+
+- **Research:** benchmarked 10+ community platforms from around the world to compare their data structures and how they keep people engaged.
+- **Data design:** built a PostgreSQL/Supabase schema with 8 normalized tables, custom indexes, and Row-Level Security so private contact details never leak to visitors.
+- **Search:** made a mobile-first directory with real-time search across names, skills, and languages, filtered by the neighborhood's 13 quadrants. People share a general area, not an exact address.
+- **Messaging and moderation:** added real-time messaging, a report button on every conversation, and an admin panel for approving listings and posting neighborhood updates.
+
+![Frogtown is split into 13 quadrants, so neighbors can find help nearby without sharing their address.](map.jpg){fig-align="center"}
+
+**Built with:** Next.js 14, TypeScript, Tailwind CSS, Supabase (PostgreSQL)
+
+[View the code on GitHub](https://github.com/wmhlanga-code/frogtownskillshub){.btn .btn-primary}

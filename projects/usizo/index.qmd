@@ -1,0 +1,18 @@
+---
+title: "USIZO — Career Services Platform"
+description: "A career services platform for CV consultation, cover letters, and interview prep."
+order: 5
+image: featured.png
+image-alt: "USIZO — Career Services Platform"
+categories:
+  - Web Development
+about:
+  template: solana
+  image: featured.png
+---
+
+A career services platform offering CV consultation, cover letter writing, and interview preparation. Features ATS-optimised CV review, role-specific cover letters, and one-on-one interview coaching.
+
+**Built with:** Next.js, JavaScript, Tailwind CSS
+
+[View the code on GitHub](https://github.com/WethuMhlanga/craft) · [Live site](https://usizo.vercel.app/)

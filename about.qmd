@@ -1,0 +1,72 @@
+---
+title: "About Me"
+---
+
+I'm a UWC alum who attended UWCSEA Dover in Singapore, and I'm currently studying Data Science & Economics at Macalester College. I thrive at the intersection of analytical thinking and collaborative problem-solving, using data to uncover insights and build impactful solutions.
+
+My economics coursework gives me a rigorous quantitative lens for analyzing markets, incentives, and behavior, while my data science training sharpens how I clean, model, and communicate data. I like taking that thinking beyond the classroom, from research with the Frogtown Neighborhood Association to building and deploying websites for clients.
+
+Outside of analytics and academics, I love playing board games, staying active, and I'm a proud member of the Macalester College rugby club team.
+
+[Download my resume (PDF)](files/Wethu-Mhlanga-Resume.pdf){.btn .btn-primary}
+
+## Education
+
+**Macalester College** · B.A. Data Science & Economics · Sep 2025 – May 2029 · GPA 3.81/4.0
+
+- **Relevant coursework:** Linear Algebra, Machine Learning, Statistical Modeling, Data Visualization, Object-Oriented Programming, Principles of Economics, Introduction to Corporate Finance
+- **Honors:** Dean's List; Kofi Annan Scholarship; Turck Presidential Honor Scholarship; Davis United World College Scholarship
+
+**UWC South East Asia (Dover Campus)** · Singapore
+
+## Experience
+
+### MacFund Fundraising Specialist — Macalester College
+*Sep 2026 – Present*
+
+- Drive alumni and parent engagement through outreach calls, updates, and fundraising conversations.
+- Helped plan major campus events, including the 2026 Reunion and academic prep.
+- Manage donor relationships through personalized correspondence and inquiry support.
+
+### Research Assistant — Macalester College × Frogtown Neighborhood Association
+*June 2026 – Aug 2026*
+
+- Benchmarked 10+ global community platforms to analyze their data structures and engagement models.
+- Built a PostgreSQL/Supabase schema with 8 normalized tables, custom indexing, and Row-Level Security.
+- Developed a mobile-first Next.js/TypeScript directory with real-time multi-filter search across 13 zones. [See the project →](projects/frogtown-skills-hub/index.qmd)
+
+### Freelance Web Developer — Divine Projects & Design Craft
+*May – June 2025*
+
+- Designed, built, and deployed responsive business websites for a catering company ([divineprojects.site](https://divineprojects.site)) and a design services business.
+- Structured contact and inquiry flows to capture customer leads, and used economic reasoning to structure service packages and pricing.
+
+## Leadership
+
+### Head of Africa Global Concerns — UWCSEA (Dover Campus)
+*Sep 2023 – Nov 2024*
+
+- **Tanzania Scholarships:** fully funded high school education for two students.
+- **Bosele House Support:** partnered with a Johannesburg home to provide shelter and care for vulnerable youth.
+
+## Certifications
+
+- Foundations of AI Engineering Certificate (June – Aug 2026)
+- R (Intermediate) Certificate (Aug 2026)
+
+## Skills
+
+**Programming**<br>
+[Python]{.skill-tag} [R]{.skill-tag} [SQL]{.skill-tag} [Java]{.skill-tag} [JavaScript]{.skill-tag} [TypeScript]{.skill-tag} [HTML/CSS]{.skill-tag}
+
+**Data & Analysis**<br>
+[Statistical Modeling]{.skill-tag} [Machine Learning]{.skill-tag} [Data Cleaning]{.skill-tag} [Data Visualization]{.skill-tag} [Econometrics]{.skill-tag}
+
+**Developer Tools**<br>
+[Git & GitHub]{.skill-tag} [PostgreSQL]{.skill-tag} [Supabase]{.skill-tag} [Firebase]{.skill-tag} [Quarto]{.skill-tag} [Next.js]{.skill-tag}
+
+## Contact
+
+- Email: [wmhlanga@macalester.edu](mailto:wmhlanga@macalester.edu)
+- GitHub: [github.com/wmhlanga-code](https://github.com/wmhlanga-code)
+- LinkedIn: [linkedin.com/in/wethu-mhlanga-b47953275](https://linkedin.com/in/wethu-mhlanga-b47953275)

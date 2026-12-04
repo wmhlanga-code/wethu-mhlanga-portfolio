@@ -1,0 +1,13 @@
+---
+title: "Welcome to my blog"
+description: "Why I'm starting this site and what I plan to write about."
+date: 2026-12-04
+author: Wethu Mhlanga
+image: featured.png
+categories:
+  - News
+---
+
+Welcome! This is where I'll share learning guides and write-ups on data science, statistics, and economics — things I've picked up in class and in my own projects.
+
+Stay tuned.
