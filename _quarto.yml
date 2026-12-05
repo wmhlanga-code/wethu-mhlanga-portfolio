@@ -8,7 +8,7 @@ project:
 
 website:
   title: "Wethu Mhlanga"
-  site-url: https://wmhlanga-code.github.io/wethu-mhlanga-portfolio/
+  site-url: https://wmhlanga-code.github.io/wethu-mhlanga/
   description: "Data Science & Economics student at Macalester College."
   navbar:
     right:
